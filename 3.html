@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Takman — Tog'-chang'i kurorti</title>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <!-- Barqaror Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body
+  style="background-image: linear-gradient(to bottom, rgba(0,0,0,0.5), rgba(0,0,0,0.7)), url('https://takman.ru/images/temp/1702735567657daecfe9192.jpg');"
+  class="font-sans antialiased bg-slate-950 text-white bg-cover bg-center bg-no-repeat bg-fixed">
+
+  <!-- 1. HEADER & HERO SECTION -->
+  <section class="min-h-screen flex flex-col justify-between">
+
+    <header class="w-full backdrop-blur-md bg-black/10">
+      <div class="container mx-auto px-4 py-4 flex items-center justify-between max-w-7xl">
+
+        <a href="./index.html">
+          <span class="text-2xl font-black tracking-wider text-white uppercase italic">Takman</span>
+        </a>
+
+        <nav class="hidden lg:flex items-center space-x-6 text-sm font-medium text-gray-200">
+          <a href="./1.html" class="hover:text-amber-400 transition-colors">Uchish</a>
+          <a href="./2.html" class="hover:text-amber-400 transition-colors">Turar joy</a>
+          <a href="./3.html" class="hover:text-amber-400 transition-colors">Xizmatlar</a>
+          <a href="./4.html" class="hover:text-amber-400 transition-colors">Narxlar</a>
+          <a href="./5.html" class="hover:text-amber-400 transition-colors">Sayohat yo'nalishi</a>
+          <a href="./6.html" class="hover:text-amber-400 transition-colors">Ma'lumotlar</a>
+          <a href="./7.html" class="text-amber-400 font-semibold flex items-center gap-1">
+            Yoz<i class="fa-solid fa-sun text-xs"></i>
+          </a>
+        </nav>
+
+        <div class="block lg:hidden">
+          <button class="inline-flex items-center justify-center" type="button"
+            data-drawer-target="drawer-right-example" data-drawer-show="drawer-right-example"
+            data-drawer-placement="right">
+            <img class="w-10 bg-white p-1 rounded" src="./menu.png" alt="Menu">
+          </button>
+        </div>
+
+        <div class="hidden lg:flex items-center space-x-6">
+          <div class="flex items-center space-x-4 text-lg text-gray-300">
+            <a href="#" class="hover:text-blue-400 transition-colors"><i class="fa-brands fa-vk"></i></a>
+            <a href="#" class="hover:text-green-400 transition-colors"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="#" class="hover:text-pink-400 transition-colors"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+          <div id="authentication-modal" tabindex="-1" aria-hidden="true"
+            class="hidden overflow-y-auto  overflow-x-hidden fixed top-0 right-0 left-0 z-50 justify-center items-center w-full md:inset-0 h-[calc(100%-1rem)] max-h-full">
+            <div class="relative bg-white p-4 w-full max-w-md max-h-full">
+              <!-- Modal content -->
+              <div class="relative bg-neutral-primary-soft border border-default rounded-base shadow-sm p-4 md:p-6">
+                <!-- Modal header -->
+                <div class="flex items-center justify-between border-b border-default pb-4 md:pb-5">
+                  <h3 class="text-lg font-medium text-black text-heading">
+                    To'ldiring
+                  </h3>
+                  <button type="button"
+                    class="text-body bg-transparent hover:bg-neutral-tertiary hover:text-heading rounded-base text-sm w-9 h-9 ms-auto inline-flex justify-center items-center"
+                    data-modal-hide="authentication-modal">
+                    <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                      fill="none" viewBox="0 0 24 24">
+                      <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M6 18 17.94 6M18 18 6.06 6" />
+                    </svg>
+                    <span class="sr-only">Close modal</span>
+                  </button>
+                </div>
+                <!-- Modal body -->
+                <form action="#" class="pt-4 md:pt-6">
+                  <div class="mb-4">
+                    <label for="email" class="block mb-2.5 text-sm font-medium text-black">Sizning
+                      emailiz</label>
+                    <input type="email" id="email"
+                      class="bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base focus:ring-brand focus:border-brand block w-full px-3 py-2.5 shadow-xs placeholder:text-body"
+                      placeholder="example@company.com" required />
+                  </div>
+                  <div>
+                    <label for="password" class="block mb-2.5 text-sm font-medium text-black">Sizning
+                      parolingiz</label>
+                    <input type="password" id="password"
+                      class="bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base focus:ring-brand focus:border-brand block w-full px-3 py-2.5 shadow-xs placeholder:text-body"
+                      placeholder="•••••••••" required />
+                  </div>
+                  <div class="flex items-start my-6">
+                    <div class="flex items-center">
+                      <input id="checkbox-remember" type="checkbox" value=""
+                        class="w-4 h-4 border border-default-medium rounded-xs bg-neutral-secondary-medium focus:ring-2 focus:ring-brand-soft">
+                      <label for="checkbox-remember" class="ms-2 text-sm font-medium text-black">Remember
+                        me</label>
+                    </div>
+                    <a href="#" class="ms-auto text-sm font-medium text-black hover:underline">Lost
+                      Password?</a>
+                  </div>
+                  <button type="submit"
+                    class="text-black bg-brand box-border border border-transparent hover:bg-brand-strong focus:ring-4 focus:ring-brand-medium shadow-xs font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none w-full mb-3">Login
+                    to your account</button>
+                  <div class="text-sm font-medium text-black">Not registered? <a href="#"
+                      class="text-black hover:underline">Create account</a></div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </header>
+
+    <!-- Mobil uchun Drawer component -->
+    <div id="drawer-right-example"
+      class="fixed top-0 right-0 z-40 h-screen p-4 overflow-y-auto transition-transform translate-x-full backdrop-blur-md bg-black/80 w-86"
+      tabindex="-1" aria-labelledby="drawer-right-label">
+      <div class="pb-4 mb-5 flex flex-col h-full justify-between relative">
+        <ul class="p-[30px] flex flex-col gap-[20px] mt-10">
+          <li><a href="./1.html" class="text-[20px] font-bold hover:text-amber-400 transition">Uchish</a></li>
+          <li><a href="./2.html" class="text-[20px] font-bold hover:text-amber-400 transition">Turar joy</a></li>
+          <li><a href="./3.html" class="text-[20px] font-bold hover:text-amber-400 transition">Xizmatlar</a></li>
+          <li><a href="./4.html" class="text-[20px] font-bold hover:text-amber-400 transition">Narxlar</a></li>
+          <li><a href="./5.html" class="text-[20px] font-bold hover:text-amber-400 transition">Yetib kelish</a></li>
+          <li><a href="./6.html" class="text-[20px] font-bold hover:text-amber-400 transition">Ma'lumotlar</a></li>
+          <li><a href="./7.html"
+              class="text-[20px] text-amber-400 font-bold hover:text-amber-300 transition flex items-center gap-1">Yoz
+              <i class="fa-solid fa-sun text-xs"></i></a></li>
+        </ul>
+        <button type="button" data-drawer-hide="drawer-right-example" aria-controls="drawer-right-example"
+          class="text-white bg-transparent hover:text-amber-400 absolute top-2.5 right-2.5 flex items-center justify-center">
+          <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+          <span class="sr-only">Close menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Hero Content -->
+    <div class="container mx-auto px-4 py-16 max-w-7xl mt-auto w-full">
+      <div class="max-w-2xl bg-black/40 p-6 md:p-8 rounded-xl backdrop-blur-sm border border-white/5">
+        <h1 class="text-4xl md:text-6xl font-black mb-4 leading-tight uppercase">
+          «Takman»da <br><span class="text-amber-400">Yashash Joylari</span>
+        </h1>
+        <p class="text-gray-200 text-sm md:text-base leading-relaxed font-light">
+          «Takman» tog‘-chang‘i kurorti — do‘stlar davrasi yoki oilaviy dam olish kunlari uchun ajoyib maskan.
+          Bu yerda maroqli hordiq chiqarishingiz uchun barcha sharoitlar mavjud: shinam kottejlar, jihozlangan
+          tog‘-chang‘i yonbag‘irlari,
+          banyalar va panoramik kafe.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. YO'RIQCHILAR (INSTRUCTORS) SECTION -->
+  <section class="w-full bg-slate-900/90 backdrop-blur-sm border-t border-b border-white/5 py-12 md:py-16">
+    <div class="container mx-auto px-4 max-w-7xl" data-aos="fade-down-right">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6 mb-8">
+        <div class="max-w-2xl space-y-3">
+          <h2 class="text-3xl md:text-4xl font-black tracking-tight text-white uppercase">
+            Tajribali Yoʻriqchilar
+          </h2>
+          <p class="text-xs md:text-sm text-gray-400 font-light leading-relaxed max-w-xl">
+            Uskunalar ijarasidan tortib, professional yo'riqchilar hamrohligida qor avtomobillarida (snegoxod)
+            uchishgacha boʻlgan barcha xizmatlar majmuasi!
+          </p>
+        </div>
+        <div class="flex-shrink-0">
+          <a href="#"
+            class="inline-block bg-amber-400 text-gray-950 hover:bg-amber-300 px-6 py-3 text-xs font-bold uppercase tracking-wider rounded-sm transition duration-200 shadow-lg">
+            Joyni band qilish
+          </a>
+        </div>
+      </div>
+
+      <!-- Galereya -->
+      <div class="w-full overflow-hidden rounded-xl" data-aos="fade-down-right">
+        <div class="flex overflow-x-auto snap-x snap-mandatory lg:grid lg:grid-cols-3 gap-4 scrollbar-none">
+          <div class="w-[85%] sm:w-[50%] flex-shrink-0 snap-start lg:w-full aspect-[4/5] lg:h-[450px]">
+            <img src="https://www.takman.ru/images/temp/1700488337655b6491e104c.webp" alt="Yo'riqchilar"
+              class="w-full h-full object-cover filter brightness-90 hover:brightness-100 rounded-lg transition duration-500">
+          </div>
+          <div class="w-[85%] sm:w-[50%] flex-shrink-0 snap-start lg:w-full aspect-[4/5] lg:h-[450px]">
+            <img src="https://www.business-class.su/uploads/material/c0/68/ec/c068ec7110a7ebd9d5622b5850bd08e4.jpg"
+              alt="Jamoa"
+              class="w-full h-full object-cover filter brightness-90 hover:brightness-100 rounded-lg transition duration-500">
+          </div>
+          <div class="w-[85%] sm:w-[50%] flex-shrink-0 snap-start lg:w-full aspect-[4/5] lg:h-[450px] relative">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBdt3P-sEvNubWhBy4luvqE7uHKNvH_C9Iaw&s"
+              alt="Snoubordchilar"
+              class="w-full h-full object-cover filter brightness-90 hover:brightness-100 rounded-lg transition duration-500">
+            <button
+              class="absolute top-1/2 right-4 -translate-y-1/2 bg-black/50 hover:bg-amber-400 hover:text-slate-950 text-white w-10 h-10 rounded-full flex items-center justify-center backdrop-blur-md transition duration-300 z-10 cursor-pointer">
+              <i class="fas fa-chevron-right text-sm"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. SKI-PASS TAKLIFI -->
+  <section class="w-full bg-slate-950/80 py-12 md:py-16 border-b border-white/5">
+    <div
+      class="container mx-auto px-4 max-w-7xl flex flex-col md:flex-row items-start md:items-center justify-between gap-6"
+      data-aos="fade-down-right">
+      <div class="max-w-xl space-y-3">
+        <h2 class="text-3xl md:text-4xl font-black tracking-tight uppercase">
+          Butun mavsum uchun <span class="text-amber-400">ski-pass</span>
+        </h2>
+        <p class="text-xs md:text-sm text-gray-400 font-light leading-relaxed">
+          Agar ski-passni birdaniga butun mavsum uchun oldindan sotib olsangiz, harajatlaringizni sezilarli darajada
+          tejab qolish imkoniyatiga ega bo'lasiz!
+        </p>
+      </div>
+      <div class="flex-shrink-0">
+        <a href="#"
+          class="inline-block bg-white text-slate-950 hover:bg-gray-200 px-6 py-3.5 text-xs font-bold uppercase tracking-wider rounded-sm transition duration-200 shadow-md">
+          Sotib olish / Balansni toʻldirish
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. SHINAM OSHXONA SLIDER SECTION -->
+  <section class="w-full bg-cover bg-center py-12 md:py-20 border-b border-white/5"
+    style="background-image: linear-gradient(to right, rgba(15, 23, 42, 0.9) 0%, rgba(15, 23, 42, 0.5) 60%, rgba(0, 0, 0, 0.3) 100%), url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=2070');">
+    <div class="container mx-auto px-4 max-w-7xl flex flex-col justify-between min-h-[400px]"
+      data-aos="fade-down-right">
+      <div class="max-w-2xl space-y-4 md:space-y-6">
+        <h2 class="text-3xl md:text-4xl lg:text-5xl font-black tracking-tight uppercase drop-shadow-md">
+          Shinam oshxona
+        </h2>
+        <div class="space-y-4 text-xs md:text-sm text-gray-200 font-light leading-relaxed max-w-xl drop-shadow-sm">
+          <p>
+            «Takman» togʻ-changʻi kurorti — doʻstlar davrasi yoki oila bilan dam olish kunlarini maroqli oʻtkazish uchun
+            eng ideal maskandir. Bu yerda barcha sharoitlar yaratilgan: jihozlangan togʻ-changʻi yonbagʻirlari,
+            zamonaviy sport anjomlari, issiq hammomlar va ajoyib panoramali kafe.
+          </p>
+          <p class="hidden sm:block text-gray-300">
+            Keng oshxonamizda milliy va g'arb taomlaridan, shuningdek, issiq ichimliklardan bahramand boʻlishingiz,
+            go'zal togʻ manzarasini tomosha qilib, kunlik charchoqni chiqarishingiz mumkin.
+          </p>
+        </div>
+        <div class="pt-2">
+          <a href="#"
+            class="inline-block bg-amber-400 text-gray-950 hover:bg-amber-300 px-6 py-3 text-xs font-bold uppercase tracking-wider rounded-sm transition duration-200 shadow-md">
+            Batafsil ma'lumot
+          </a>
+        </div>
+      </div>
+      <!-- Slayder nuqtalari -->
+      <div class="flex justify-center items-center space-x-2.5 pt-8">
+        <button class="w-2.5 h-2.5 rounded-full bg-amber-400 transition duration-200" aria-label="Slide 1"></button>
+        <button class="w-2.5 h-2.5 rounded-full bg-white/40 hover:bg-white/70 transition duration-200"
+          aria-label="Slide 2"></button>
+        <button class="w-2.5 h-2.5 rounded-full bg-white/40 hover:bg-white/70 transition duration-200"
+          aria-label="Slide 3"></button>
+        <button class="w-2.5 h-2.5 rounded-full bg-white/40 hover:bg-white/70 transition duration-200"
+          aria-label="Slide 4"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. JIXOZLAR IJARASI SECTION -->
+  <section class="w-full bg-cover bg-center py-12 md:py-20 border-b border-white/5"
+    style="background-image: linear-gradient(to right, rgba(15, 23, 42, 0.9) 0%, rgba(15, 23, 42, 0.5) 60%, rgba(0, 0, 0, 0.3) 100%), url('https://avatars.mds.yandex.net/get-altay/13444254/2a000001909c2e97d7ef330673d3e88515b1/L_height');">
+    <div class="container mx-auto px-4 max-w-7xl flex flex-col justify-between min-h-[400px]"
+      data-aos="fade-down-right">
+      <div class="max-w-2xl space-y-4 md:space-y-6">
+        <h2 class="text-3xl md:text-4xl lg:text-5xl font-black tracking-tight uppercase drop-shadow-md">
+          Jihozlar ijarasi
+        </h2>
+        <div class="space-y-4 text-xs md:text-sm text-gray-200 font-light leading-relaxed max-w-xl drop-shadow-sm">
+          <p>
+            Ijara markazimizda eng zamonaviy, xavfsiz va sinovdan o'tgan changʻilar, snoubordlar hamda barcha zarur
+            himoya kiyimlari (shlemlar, ko'zoynaklar) sizni kutmoqda.
+          </p>
+          <p class="hidden sm:block text-gray-300">
+            Bizning professional mutaxassislarimiz sizning bo'yingiz, vazningiz hamda uchish tajribangizga mos keladigan
+            eng mukammal jihozni tanlashda beminnat yordam berishadi.
+          </p>
+        </div>
+        <div class="pt-2">
+          <a href="#"
+            class="inline-block bg-amber-400 text-gray-950 hover:bg-amber-300 px-6 py-3 text-xs font-bold uppercase tracking-wider rounded-sm transition duration-200 shadow-md">
+            Jihozlarni tanlash
+          </a>
+        </div>
+      </div>
+      <!-- Slayder nuqtalari -->
+      <div class="flex justify-center items-center space-x-2.5 pt-8">
+        <button class="w-2.5 h-2.5 rounded-full bg-white/40 hover:bg-white/70 transition duration-200"
+          aria-label="Slide 1"></button>
+        <button class="w-2.5 h-2.5 rounded-full bg-amber-400 transition duration-200" aria-label="Slide 2"></button>
+        <button class="w-2.5 h-2.5 rounded-full bg-white/40 hover:bg-white/70 transition duration-200"
+          aria-label="Slide 3"></button>
+        <button class="w-2.5 h-2.5 rounded-full bg-white/40 hover:bg-white/70 transition duration-200"
+          aria-label="Slide 4"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. METRO / POYEZD & ISH GRAFIGI BLOKI -->
+  <section class="bg-white py-12 md:py-16">
+    <div class="container mx-auto px-4 max-w-7xl" data-aos="fade-down-right">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
+
+        <!-- Xarita -->
+        <div class="relative h-[300px] lg:h-auto rounded-xl overflow-hidden group shadow-md">
+          <a href="https://yandex.com/maps/?ll=57.854492%2C58.261905&z=9&mode=search&text=Горнолыжный%20курорт%20Такман"
+            target="_blank"
+            class="absolute inset-0 block w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105"
+            style="background-image: url('https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&q=80&w=1200');">
+            <div
+              class="absolute inset-0 bg-black/20 group-hover:bg-black/30 transition-colors flex items-center justify-center">
+              <div
+                class="bg-white text-slate-900 px-5 py-3 rounded-sm font-bold text-xs uppercase tracking-wider shadow-xl flex items-center gap-2 border border-slate-200">
+                Xaritani Yandex Maps'da ochish
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <!-- Ma'lumot -->
+        <div
+          class="bg-slate-50 text-slate-900 p-6 md:p-8 rounded-xl flex flex-col justify-center border border-slate-100 shadow-sm">
+          <h3
+            class="text-2xl md:text-3xl font-black tracking-tight mb-4 uppercase border-b-4 border-slate-900 pb-2 inline-block self-start">
+            Yetib kelish
+          </h3>
+          <p class="text-sm text-gray-600 leading-relaxed mb-3">
+            "Lastochka" tezyurar poyezdi sizni Chusovoy shahrigacha xavfsiz olib boradi.
+          </p>
+          <p class="text-sm text-gray-600 leading-relaxed">
+            U yerdan esa maxsus avtobus (transfer) orqali to'g'ridan-to'g'ri "Takman" tog'-chang'i kurortiga osongina
+            o'tib olasiz.
+          </p>
+        </div>
+
+        <!-- Ish vaqti -->
+        <div class="bg-[#161d26] text-white p-6 md:p-8 rounded-xl flex flex-col justify-center shadow-md">
+          <h3 class="text-2xl md:text-3xl font-black tracking-tight mb-6 uppercase">
+            Ish grafigi
+          </h3>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
+            <div class="border-l-2 border-cyan-500 pl-3">
+              <h4 class="font-bold text-gray-400 uppercase tracking-wider text-[11px]">Administratsiya</h4>
+              <p class="text-sm font-medium mt-0.5">Har kuni: 9:00 - 23:00</p>
+            </div>
+
+            <div class="border-l-2 border-cyan-500 pl-3">
+              <h4 class="font-bold text-gray-400 uppercase tracking-wider text-[11px]">Anjomlar ijarasi</h4>
+              <p class="text-sm font-medium mt-0.5">Har kuni: 9:00 - 23:00</p>
+            </div>
+
+            <div class="border-l-2 border-pink-500 pl-3">
+              <h4 class="font-bold text-gray-400 uppercase tracking-wider text-[11px]">Kafe</h4>
+              <p class="text-sm font-medium mt-0.5">Har kuni: 9:00 - 23:00</p>
+            </div>
+
+            <div class="border-l-2 border-pink-500 pl-3">
+              <h4 class="font-bold text-gray-400 uppercase tracking-wider text-[11px]">Instruktorlar</h4>
+              <p class="text-sm font-medium mt-0.5">Har kuni: 9:00 - 23:00</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Flowbite JS (Drawer ishlashi uchun) -->
+  <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+
+  <div id="authentication-modal" tabindex="-1" aria-hidden="true"
+        class="hidden overflow-y-auto  overflow-x-hidden fixed top-0 right-0 left-0 z-50 justify-center items-center w-full md:inset-0 h-[calc(100%-1rem)] max-h-full">
+        <div class="relative bg-white p-4 w-full max-w-md max-h-full">
+            <!-- Modal content -->
+            <div class="relative bg-neutral-primary-soft border border-default rounded-base shadow-sm p-4 md:p-6">
+                <!-- Modal header -->
+                <div class="flex items-center justify-between border-b border-default pb-4 md:pb-5">
+                    <h3 class="text-lg font-medium text-black text-heading">
+                        To'ldiring
+                    </h3>
+                    <button type="button"
+                        class="text-body bg-transparent hover:bg-neutral-tertiary hover:text-heading rounded-base text-sm w-9 h-9 ms-auto inline-flex justify-center items-center"
+                        data-modal-hide="authentication-modal">
+                        <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24"
+                            height="24" fill="none" viewBox="0 0 24 24">
+                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M6 18 17.94 6M18 18 6.06 6" />
+                        </svg>
+                        <span class="sr-only">Close modal</span>
+                    </button>
+                </div>
+                <!-- Modal body -->
+                <form action="#" class="pt-4 md:pt-6">
+                    <div class="mb-4">
+                        <label for="email" class="block mb-2.5 text-sm font-medium text-black">Sizning
+                            emailiz</label>
+                        <input type="email" id="email"
+                            class="bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base focus:ring-brand focus:border-brand block w-full px-3 py-2.5 shadow-xs placeholder:text-body"
+                            placeholder="example@company.com" required />
+                    </div>
+                    <div>
+                        <label for="password" class="block mb-2.5 text-sm font-medium text-black">Sizning
+                            parolingiz</label>
+                        <input type="password" id="password"
+                            class="bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base focus:ring-brand focus:border-brand block w-full px-3 py-2.5 shadow-xs placeholder:text-body"
+                            placeholder="•••••••••" required />
+                    </div>
+                    <div class="flex items-start my-6">
+                        <div class="flex items-center">
+                            <input id="checkbox-remember" type="checkbox" value=""
+                                class="w-4 h-4 border border-default-medium rounded-xs bg-neutral-secondary-medium focus:ring-2 focus:ring-brand-soft">
+                            <label for="checkbox-remember" class="ms-2 text-sm font-medium text-black">Remember
+                                me</label>
+                        </div>
+                        <a href="#" class="ms-auto text-sm font-medium text-black hover:underline">Lost
+                            Password?</a>
+                    </div>
+                    <button type="submit"
+                        class="text-black bg-brand box-border border border-transparent hover:bg-brand-strong focus:ring-4 focus:ring-brand-medium shadow-xs font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none w-full mb-3">Login
+                        to your account</button>
+                    <div class="text-sm font-medium text-black">Not registered? <a href="#"
+                            class="text-black hover:underline">Create account</a></div>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

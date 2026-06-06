@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Takman - Turar joylar</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body style="background-image: linear-gradient(to bottom, rgba(0,0,0,0.5), rgba(0,0,0,0.7)), url('https://takman.ru/images/temp/1702735567657daecfe9192.jpg');" class="font-sans antialiased bg-slate-950 text-white">
+
+    <!-- 1. HEADER & HERO SECTION -->
+  <header class="w-full backdrop-blur-md bg-black/10">
+      <div class="container mx-auto px-4 py-4 flex items-center justify-between">
+        
+        <a href="./index.html">
+            <span class="text-2xl font-black tracking-wider text-white uppercase italic">Takman</span>
+        </a>
+
+
+        <nav class="hidden lg:flex items-center space-x-6 text-sm font-medium text-gray-200">
+          <a href="./1.html" class="hover:text-amber-400 transition-colors">Uchish</a>
+          <a href="./2.html" class="hover:text-amber-400 transition-colors">Turar joy</a>
+          <a href="./3.html" class="hover:text-amber-400 transition-colors">Xizmatlar</a>
+          <a href="./4.html" class="hover:text-amber-400 transition-colors">Narxlar</a>
+          <a href="./5.html" class="hover:text-amber-400 transition-colors">Sayohat yo'nalishi</a>
+          <a href="./6.html" class="hover:text-amber-400 transition-colors">Ma'lumotlar</a>
+          <a href="./7.html" class="text-amber-400 font-semibold flex items-center gap-1">
+            Yoz<i class="fa-solid fa-sun text-xs"></i>
+          </a>
+        </nav>
+
+           <div class="block lg:hidden">
+    <button
+        class="inline-flex items-center justify-center"
+        type="button"
+        data-drawer-target="drawer-right-example"
+        data-drawer-show="drawer-right-example"
+        data-drawer-placement="right">
+        <img class="w-10 bg-white" src="./menu.png" alt="Menu">
+    </button>
+</div>
+        <div class="hidden lg:flex items-center space-x-6">
+          <div class="flex items-center space-x-4 text-lg text-gray-300">
+            <a href="#" class="hover:text-blue-400 transition-colors"><i class="fa-brands fa-vk"></i></a>
+            <a href="#" class="hover:text-green-400 transition-colors"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="#" class="hover:text-pink-400 transition-colors"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+           <button data-modal-target="authentication-modal" data-modal-toggle="authentication-modal"
+                        class="text-white bg-brand box-border border border-transparent hover:bg-brand-strong focus:ring-4 focus:ring-brand-medium shadow-xs font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none"
+                        type="button">
+                        Onlayn xarid qilish
+                    </button>
+        </div>
+
+      </div>
+    </header>
+
+       <div class="block lg:hidden">
+    <button
+        class="inline-flex items-center justify-center"
+        type="button"
+        data-drawer-target="drawer-right-example"
+        data-drawer-show="drawer-right-example"
+        data-drawer-placement="right">
+        <img class="w-10 bg-white" src="./menu.png" alt="Menu">
+    </button>
+</div>
+
+    <!-- drawer component -->
+    <div id="drawer-right-example"
+        class="fixed top-0 right-0 z-40 h-screen p-4 overflow-y-auto transition-transform translate-x-full backdrop-blur-md bg-black/10 w-96"
+        tabindex="-1" aria-labelledby="drawer-right-label">
+        <div class=" pb-4 mb-5 flex items-center">
+            <ul class="p-[30px]">
+                <li class="flex flex-col gap-[10px]">
+                     <a href="./1.html" class="text-[20px] fond-bold hover:text-cyan-400 transition">Uchish</a>
+                    <a href="./2.html" class="text-[20px] fond-bold hover:text-cyan-400 transition">Turar joy</a>
+                    <a href="./3.html" class="text-[20px] fond-bold hover:text-cyan-400 transition">Xizmatlar</a>
+                    <a href="./4.html" class="text-[20px] fond-bold hover:text-cyan-400 transition">Narxlar</a>
+                    <a href="./5.html" class="text-[20px] fond-bold hover:text-cyan-400 transition">Yetib kelish</a>
+                    <a href="./6.html" class="text-[20px] fond-bold hover:text-cyan-400 transition">Ma'lumotlar</a>
+                    <a href="./7.html" class="text-[20px] text-amber-400 fond-bold hover:text-amber-300 transition flex items-center gap-1">
+                        Yoz
+                    </a>
+                </li>
+            </ul>
+            <button type="button" data-drawer-hide="drawer-right-example" aria-controls="drawer-right-example"
+                class="text-body bg-transparent hover:text-heading hover:bg-neutral-tertiary rounded-base w-9 h-9 absolute top-2.5 end-2.5 flex items-center justify-center">
+                <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                    fill="none" viewBox="0 0 24 24">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M6 18 17.94 6M18 18 6.06 6" />
+                </svg>
+                <span class="sr-only">Close menu</span>
+            </button>
+        </div>
+        
+    </div>
+    <!-- 2. NARXLAR JADVALI (OPTIMALLASHTIRILGAN VA YAGONA BO'LIM) -->
+    <section id="narxlar" class="w-full bg-white py-16 md:py-24 text-slate-900 font-sans">
+        <div class="container mx-auto px-4 max-w-7xl">
+
+            <div class="mb-10 space-y-2 border-b border-gray-100 pb-6">
+                <h2 class="text-3xl md:text-4xl font-black tracking-tight text-slate-950 uppercase">
+                    Turar joy narxlari va tariflar
+                </h2>
+                <p class="text-sm text-gray-500 font-normal">
+                    Kottejlar va Ski Motel xonalari uchun joriy mavsumiy tasdiqlangan tariflar rejasidan namuna
+                </p>
+            </div>
+
+            <div class="w-full overflow-x-auto shadow-2xl border border-gray-200 rounded-lg">
+                <table class="w-full text-left border-collapse min-w-[900px]">
+                    <thead>
+                        <tr class="bg-slate-900 border-b border-slate-800 text-[11px] font-bold tracking-widest text-gray-400 uppercase">
+                            <th class="p-4 text-white" rowspan="2">Mehmonxona / Kottej</th>
+                            <th class="p-4 text-white" rowspan="2">Xona turi</th>
+                            <th class="p-4 text-center text-white" rowspan="2">Xonalar soni</th>
+                            <th class="p-4 text-center border-l border-slate-800 bg-slate-900/80 text-amber-400" colspan="2">Ish kunlari (Dush - Jum)</th>
+                            <th class="p-4 text-center border-l border-slate-800 bg-slate-900/60 text-emerald-400" colspan="2">Dam olish kunlari (Shan - Yak)</th>
+                        </tr>
+                        <tr class="bg-slate-900/95 border-b border-slate-800 text-[10px] font-bold tracking-wider text-gray-300 uppercase">
+                            <th class="p-3 text-center border-l border-slate-800">Xona (1 kun)</th>
+                            <th class="p-3 text-center">Butun kottej</th>
+                            <th class="p-3 text-center border-l border-slate-800">Xona (1 kun)</th>
+                            <th class="p-3 text-center">Butun kottej</th>
+                        </tr>
+                    </thead>
+
+                    <tbody class="text-xs md:text-sm divide-y divide-gray-200 bg-white">
+                        <!-- Kottej 1 -->
+                        <tr class="hover:bg-slate-50 transition">
+                            <td class="p-4 font-bold text-slate-950">Medveji xoll <span class="block text-[10px] font-normal text-gray-400 mt-1">21 o'rinli</span></td>
+                            <td class="p-4 text-gray-600 space-y-1"><div>Ikki kishilik</div><div class="text-gray-400 border-t border-gray-100 pt-1">Uch kishilik</div></td>
+                            <td class="p-4 text-center text-gray-600 space-y-1"><div>3 ta xona</div><div class="text-gray-400 border-t border-gray-100 pt-1">5 ta xona</div></td>
+                            <td class="p-4 text-center font-medium border-l border-gray-150 space-y-1"><div>350 000 so'm</div><div class="text-gray-400 border-t border-gray-100 pt-1">400 000 so'm</div></td>
+                            <td class="p-4 text-center font-semibold text-amber-600 bg-amber-50/20" rowspan="1">2 800 000 so'm <span class="block text-[9px] font-normal text-gray-400 mt-1">(Ikki kunga 2 500 000)</span></td>
+                            <td class="p-4 text-center font-medium border-l border-gray-150 bg-slate-50/50 space-y-1"><div>450 000 so'm</div><div class="text-gray-400 border-t border-gray-100 pt-1">500 000 so'm</div></td>
+                            <td class="p-4 text-center font-bold text-amber-700 bg-slate-50">3 800 000 so'm</td>
+                        </tr>
+
+                        <!-- Kottej 2 -->
+                        <tr class="hover:bg-slate-50 transition">
+                            <td class="p-4 font-bold text-slate-950">Belaya belka <span class="block text-[10px] font-normal text-gray-400 mt-1">20 o'rinli</span></td>
+                            <td class="p-4 text-gray-600 space-y-1"><div>Uch kishilik</div><div class="text-gray-400 border-t border-gray-100 pt-1">To'rt kishilik</div></td>
+                            <td class="p-4 text-center text-gray-600 space-y-1"><div>4 ta xona</div><div class="text-gray-400 border-t border-gray-100 pt-1">2 ta xona</div></td>
+                            <td class="p-4 text-center font-medium border-l border-gray-150 space-y-1"><div>400 000 so'm</div><div class="text-gray-400 border-t border-gray-100 pt-1">500 000 so'm</div></td>
+                            <td class="p-4 text-center font-semibold text-amber-600 bg-amber-50/20">2 500 000 so'm</td>
+                            <td class="p-4 text-center font-medium border-l border-gray-150 bg-slate-50/50 space-y-1"><div>500 000 so'm</div><div class="text-gray-400 border-t border-gray-100 pt-1">600 000 so'm</div></td>
+                            <td class="p-4 text-center font-bold text-amber-700 bg-slate-50">3 200 000 so'm</td>
+                        </tr>
+
+                        <!-- Kottej 3 -->
+                        <tr class="hover:bg-slate-50 transition">
+                            <td class="p-4 font-bold text-slate-950">Lisya nora <span class="block text-[10px] font-normal text-gray-400 mt-1">6 o'rinli</span></td>
+                            <td class="p-4 text-gray-600">Ikki kishilik</td>
+                            <td class="p-4 text-center text-gray-600">3 ta xona</td>
+                            <td class="p-4 text-center font-medium border-l border-gray-150">420 000 so'm</td>
+                            <td class="p-4 text-center font-semibold text-amber-600 bg-amber-50/20">1 200 000 so'm</td>
+                            <td class="p-4 text-center font-medium border-l border-gray-150 bg-slate-50/50">550 000 so'm</td>
+                            <td class="p-4 text-center font-bold text-amber-700 bg-slate-50">1 600 000 so'm</td>
+                        </tr>
+
+                        <!-- Kottej 4 (Yangi qo'shilgan/birlashgan qism) -->
+                        <tr class="hover:bg-slate-50 transition">
+                            <td class="p-4 font-bold text-slate-950">Sova & Oleniy <span class="block text-[10px] font-normal text-gray-400 mt-1">8 o'rinli premium</span></td>
+                            <td class="p-4 text-gray-600">Ikki kishilik kottej</td>
+                            <td class="p-4 text-center text-gray-600">4-6 ta xona</td>
+                            <td class="p-4 text-center font-medium border-l border-gray-150">450 000 so'm</td>
+                            <td class="p-4 text-center font-semibold text-amber-600 bg-amber-50/20">2 550 000 so'm</td>
+                            <td class="p-4 text-center font-medium border-l border-gray-150 bg-slate-50/50">550 000 so'm</td>
+                            <td class="p-4 text-center font-bold text-amber-700 bg-slate-50">3 400 000 so'm</td>
+                        </tr>
+
+                        <!-- Ski Motel -->
+                        <tr class="hover:bg-sky-50/40 transition bg-sky-50/20">
+                            <td class="p-4 font-bold text-sky-950">Ski Motel <span class="block text-[10px] font-normal text-sky-700 mt-1">96 o'rinli majmua</span></td>
+                            <td class="p-4 text-slate-700 space-y-1"><div>Ikki kishilik</div><div class="border-t border-sky-100/50 pt-1">Uch kishilik</div><div class="border-t border-sky-100/50 pt-1">To'rt kishilik</div></td>
+                            <td class="p-4 text-center text-slate-700 space-y-1"><div>12 ta xona</div><div class="border-t border-sky-100/50 pt-1">13 ta xona</div><div class="border-t border-sky-100/50 pt-1">6 ta xona</div></td>
+                            <td class="p-4 text-center font-semibold border-l border-sky-100 space-y-1 text-slate-900"><div>220 000 so'm</div><div class="border-t border-sky-100/50 pt-1">280 000 so'm</div><div class="border-t border-sky-100/50 pt-1">350 000 so'm</div></td>
+                            <td class="p-4 text-center text-gray-400 font-light bg-sky-50/10">—</td>
+                            <td class="p-4 text-center font-semibold border-l border-sky-100 bg-slate-50/50 space-y-1 text-slate-900"><div>280 000 so'm</div><div class="border-t border-sky-100/50 pt-1">350 000 so'm</div><div class="border-t border-sky-100/50 pt-1">400 000 so'm</div></td>
+                            <td class="p-4 text-center text-gray-400 font-light bg-slate-50/50">—</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- 3. ESLETMALAR VIZUAL BLOKI -->
+            <div class="mt-10 bg-slate-50 rounded-xl p-6 md:p-8 border border-slate-200/60 space-y-4 shadow-sm">
+                <h4 class="text-sm font-bold text-slate-950 uppercase tracking-wider flex items-center gap-2">
+                    <i class="fas fa-info-circle text-amber-500 text-lg"></i> Muhim eslatmalar va ichki tartib qoidalari:
+                </h4>
+                <ul class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-3 text-xs md:text-sm text-gray-600 leading-relaxed list-disc list-inside">
+                    <li>Mehmonxonada xizmat koʻrsatish va mijozlarni qabul qilish <b>24/7 (kun-u tun)</b> rejimida ishlaydi.</li>
+                    <li>Xonaga joylashish (Check-in) soat <b>15:00 dan</b> boshlanadi, xonani boʻshatish (Check-out) esa soat <b>14:00 gacha</b>.</li>
+                    <li>Xonaga joylashayotganda shaxsni tasdiqlovchi hujjat (pasport) taqdim etilishi shart.</li>
+                    <li>Yongʻin xavfsizligi qoidalariga binoan xonalarda shaxsiy elektr isitgichlaridan foydalanish taqiqlanadi.</li>
+                    <li>Xonalarda va umumiy yopiq hududlarda kalyan yoki tamaki mahsulotlarini chekish qat'iyan man etiladi.</li>
+                    <li>Kurort hududidagi mehmonxonalarga uy hayvonlarini olib kirishga ruxsat berilmaydi.</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 4. FOOTER SECTION -->
+    <footer class="w-full bg-slate-900 py-16 border-t border-white/5 text-white font-sans">
+        <div class="container mx-auto px-4 max-w-7xl">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-8 items-start">
+
+                <div class="space-y-6">
+                    <div class="text-2xl font-bold tracking-wider uppercase">
+                        <span class="block text-[9px] font-light tracking-widest text-gray-400">Tog'-chang'i kurorti</span>
+                        TAKMAN
+                    </div>
+
+                    <div class="space-y-2 text-xs text-gray-400">
+                        <a href="#" class="block hover:text-amber-400 transition underline underline-offset-4 decoration-gray-700">
+                            Kurort xizmatlaridan foydalanish qoidalari
+                        </a>
+                        <a href="#" class="block hover:text-amber-400 transition underline underline-offset-4 decoration-gray-700">
+                            Shaxsiy ma'lumotlarni qayta ishlash siyosati
+                        </a>
+                    </div>
+
+                    <p class="text-[10px] text-gray-500 tracking-wide pt-4">
+                        © MCHJ «Takman». Barcha huquqlar himoyalangan.
+                    </p>
+                </div>
+
+                <div class="space-y-6 md:pl-12 lg:pl-24">
+                    <h3 class="text-2xl md:text-3xl font-bold tracking-tight text-white uppercase">
+                        Kontaktlar
+                    </h3>
+
+                    <div class="space-y-3 text-xs md:text-sm text-gray-400 font-light leading-relaxed">
+                        <p class="flex items-start gap-2">
+                            <span class="text-gray-300">618206, Perm o'lkasi, Chusovoy sh., Mira ko'chasi, 17-uy, 401-ofis</span>
+                        </p>
+                        <p>
+                            <a href="mailto:takman59@mail.ru" class="text-amber-400 hover:text-amber-300 transition font-medium">
+                                takman59@mail.ru
+                            </a>
+                        </p>
+                        <p>
+                            <a href="tel:+73422569583" class="text-white hover:text-amber-400 transition text-base font-semibold tracking-wide">
+                                +7 (342) 256-95-83
+                            </a>
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+         <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+         <div id="authentication-modal" tabindex="-1" aria-hidden="true"
+        class="hidden overflow-y-auto  overflow-x-hidden fixed top-0 right-0 left-0 z-50 justify-center items-center w-full md:inset-0 h-[calc(100%-1rem)] max-h-full">
+        <div class="relative bg-white p-4 w-full max-w-md max-h-full">
+            <!-- Modal content -->
+            <div class="relative bg-neutral-primary-soft border border-default rounded-base shadow-sm p-4 md:p-6">
+                <!-- Modal header -->
+                <div class="flex items-center justify-between border-b border-default pb-4 md:pb-5">
+                    <h3 class="text-lg font-medium text-black text-heading">
+                        To'ldiring
+                    </h3>
+                    <button type="button"
+                        class="text-body bg-transparent hover:bg-neutral-tertiary hover:text-heading rounded-base text-sm w-9 h-9 ms-auto inline-flex justify-center items-center"
+                        data-modal-hide="authentication-modal">
+                        <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24"
+                            height="24" fill="none" viewBox="0 0 24 24">
+                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M6 18 17.94 6M18 18 6.06 6" />
+                        </svg>
+                        <span class="sr-only">Close modal</span>
+                    </button>
+                </div>
+                <!-- Modal body -->
+                <form action="#" class="pt-4 md:pt-6">
+                    <div class="mb-4">
+                        <label for="email" class="block mb-2.5 text-sm font-medium text-black">Sizning
+                            emailiz</label>
+                        <input type="email" id="email"
+                            class="bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base focus:ring-brand focus:border-brand block w-full px-3 py-2.5 shadow-xs placeholder:text-body"
+                            placeholder="example@company.com" required />
+                    </div>
+                    <div>
+                        <label for="password" class="block mb-2.5 text-sm font-medium text-black">Sizning
+                            parolingiz</label>
+                        <input type="password" id="password"
+                            class="bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base focus:ring-brand focus:border-brand block w-full px-3 py-2.5 shadow-xs placeholder:text-body"
+                            placeholder="•••••••••" required />
+                    </div>
+                    <div class="flex items-start my-6">
+                        <div class="flex items-center">
+                            <input id="checkbox-remember" type="checkbox" value=""
+                                class="w-4 h-4 border border-default-medium rounded-xs bg-neutral-secondary-medium focus:ring-2 focus:ring-brand-soft">
+                            <label for="checkbox-remember" class="ms-2 text-sm font-medium text-black">Remember
+                                me</label>
+                        </div>
+                        <a href="#" class="ms-auto text-sm font-medium text-black hover:underline">Lost
+                            Password?</a>
+                    </div>
+                    <button type="submit"
+                        class="text-black bg-brand box-border border border-transparent hover:bg-brand-strong focus:ring-4 focus:ring-brand-medium shadow-xs font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none w-full mb-3">Login
+                        to your account</button>
+                    <div class="text-sm font-medium text-black">Not registered? <a href="#"
+                            class="text-black hover:underline">Create account</a></div>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
